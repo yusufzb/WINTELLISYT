@@ -29,6 +29,18 @@ Conventional SCADA reporting often masks mechanical faults behind uncalibrated a
 
 Satellite imagery © 2026 Esri and its licensors. Sources include Esri, Maxar, Earthstar Geographics, and the GIS User Community. [Esri map attribution](https://support.esri.com/en-us/knowledge-base/what-is-the-correct-way-to-cite-an-arcgis-online-basema-000012040). SCADA data from Cubico Sustainable Investments, [Kelmarsh wind farm data](https://doi.org/10.5281/zenodo.16807551) (CC BY 4.0).
 
+### Single-turbine 360° diagnostic chain
+
+![Kelmarsh WT-01 diagnostic dashboard for 2017 with a power curve, wind-speed-bin deviations, and a daily performance timeline](docs/images/dashboard-kelmarsh-2017-turbine-diagnostics.png)
+
+*Kelmarsh WT-01, 2017. The diagnostic view pairs power and wind-speed deviations with daily performance and availability trends.*
+
+### Fleet outage Pareto and sensor provenance
+
+![Kelmarsh 2017 outage dashboard showing downtime by subsystem, leading stop codes, and an outage timeline](docs/images/dashboard-kelmarsh-2017-fleet-outages.png)
+
+*Kelmarsh wind farm, 2017. The fleet view ranks downtime by subsystem and stop code, then shows outage episodes and pre/post-event performance.*
+
 ## Interactive Workbench Architecture (`3 Cohesive Workspaces`)
 
 ### 1. Site Cockpit & Interactive Folium Geo-Map
