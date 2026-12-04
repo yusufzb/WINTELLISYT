@@ -21,6 +21,14 @@ Conventional SCADA reporting often masks mechanical faults behind uncalibrated a
 
 ---
 
+## Dashboard example
+
+![WINTELLISYT Site Cockpit for Kelmarsh in 2017, with turbine markers, wake corridors, capacity factors, and power deviations](docs/images/dashboard-kelmarsh-2017.png)
+
+*Kelmarsh wind farm, 2017. The Site Cockpit compares six turbines on a map and shows net versus theoretical capacity factors alongside power performance.*
+
+Satellite imagery © 2026 Esri and its licensors. Sources include Esri, Maxar, Earthstar Geographics, and the GIS User Community. [Esri map attribution](https://support.esri.com/en-us/knowledge-base/what-is-the-correct-way-to-cite-an-arcgis-online-basema-000012040). SCADA data from Cubico Sustainable Investments, [Kelmarsh wind farm data](https://doi.org/10.5281/zenodo.16807551) (CC BY 4.0).
+
 ## Interactive Workbench Architecture (`3 Cohesive Workspaces`)
 
 ### 1. Site Cockpit & Interactive Folium Geo-Map
